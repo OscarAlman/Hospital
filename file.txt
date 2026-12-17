@@ -1,1 +1,20 @@
-lm xlmw mw ksmrk xs fi irgvctxih
+class product:
+    def __init__(self,price,stock):
+        self.price=price
+        self.stock=stock
+        
+        
+    def add_product(self,price):
+        self.product.append()
+        
+    
+class vending_machine(product):
+    def __init__(self,money=0,product=0):
+        self.money=money
+        self.product=product
+    
+    
+    
+
+
+coke=product('coke',15,2)
